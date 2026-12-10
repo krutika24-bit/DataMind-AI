@@ -1,0 +1,64 @@
+# Virtual Environment
+venv/
+
+# Environment variables
+.env
+
+# Streamlit secrets
+.streamlit/
+
+# Uploaded datasets and datasets analyses
+/data/
+reports/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Machine Learning model checkpoints
+*.h5
+*.hdf5
+*.hdf
+*.pickle
+*.pkl
+*.pickle
+
+# Streamlit session state
+.st_session_state/
+
+# Jupyter notebook
+.ipynb_checkpoints/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*/build/
+*/dist/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# DataMind specific
+chat_history/
+
+# Streamlit session state
+.st_session_state/
+
+# Logs
+streamlit_run.log
