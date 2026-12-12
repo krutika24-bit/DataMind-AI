@@ -1,5 +1,5 @@
 # DataMind AI
-# Turn Data into Intelligence
+# Turn Data into Intelligence                                                                                           #AUTHOR : KRUTIKA BHOI 
 
 ## Project Tagline
 Turn Data into Intelligence
