@@ -376,7 +376,7 @@ Create `.streamlit/secrets.toml`:
 ```toml
  OPENROUTER_API_KEY = "your_api_key_here"
 ```
-- Not gitignored (streamlit/.streamlit typically not committed)
+- `.streamlit/secrets.toml` is ignored by this repository's `.gitignore`; configure production secrets in the hosting provider instead
 - Best for production deployment
 - Highest priority for key lookup
 
@@ -405,6 +405,11 @@ DataMind AI is built with Streamlit, which unifies the backend and frontend:
 3. Set `OPENROUTER_API_KEY` as a secret in Streamlit Cloud dashboard
 4. Deploy - Streamlit will automatically install dependencies and run `streamlit run app.py`
 5. AI features will work once the key is set in secrets
+
+### Vercel Compatibility
+This project is a Streamlit application, not a Flask or FastAPI HTTP application. `app.py` runs the Streamlit server and does not export a serverless `app`, `application`, or `handler`; Vercel's Python-function detection therefore cannot deploy it as-is. Do not add a placeholder application export or a `vercel.json` rewrite to work around this error.
+
+Deploy the existing application to Streamlit Community Cloud (or another host that runs persistent Streamlit servers). This repository has no separate JavaScript frontend or API backend to deploy on Vercel. Vercel becomes an option only if the application is deliberately redesigned into a separately hosted frontend and an HTTP API.
 
 ### Running Tests
 ## Sample Dataset Instructions
