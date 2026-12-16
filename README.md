@@ -1088,9 +1088,4 @@ DataMind-AI/
     └── helpers.py                                     # Helper functions
 `
 
-## Theme customization
 
-The default Midnight Teal theme is defined in `.streamlit/config.toml`.
-`ui/styles.py` contains the shared dark and light design tokens, spacing, borders,
-and responsive behavior. Use the sidebar's **Light mode** toggle to switch
-appearance; shared page headings and metrics are in `ui/components.py`.
